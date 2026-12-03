@@ -1,2 +1,4 @@
 .idea
 .cursor/
+.env
+__pycache__/

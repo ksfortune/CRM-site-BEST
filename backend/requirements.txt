@@ -3,3 +3,8 @@ fastapi
 uvicorn[standard]
 sqlalchemy
 psycopg2-binary
+pydantic[email]
+pyjwt
+python-dotenv
+# для тестов
+pytest
