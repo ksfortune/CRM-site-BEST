@@ -1,4 +1,4 @@
-"""Компании, представители, комментарии, сферы деятельности. Права — из вкладки «Права (Дима)»."""
+"""Компании, представители, комментарии, сферы деятельности.»."""
 from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response, status
